@@ -23,6 +23,7 @@ This table is also the rotation log. The Claude Project reads the last row to pi
 | 6 | Isaac and Rebeccah | Chayei Sarah | Epic painted scene | 3 | [prompts and images](posts/06-chayei-sarah-isaac-and-rebeccah/) |
 | 7 | Two Sayings I Love | Chayei Sarah | Illuminated manuscript | 1 | [prompts and images](posts/07-chayei-sarah-two-sayings-i-love/) |
 | 8 | Prophets and Torah | Toldot | Pastel portrait | 2 | [prompts and images](posts/08-toldot-prophets-and-torah/) |
+| 9 | Dina at Penuel | Vayishlach | Epic painted scene | 3 | [prompts and images](posts/09-vayishlach-dina-at-penuel/) |
 
 ## How I use it
 
