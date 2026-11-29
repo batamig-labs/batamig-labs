@@ -30,24 +30,24 @@ Do not include any text, letters, or writing in the image.
 
 ## Image 2 – inline, after "My father promptly took out from his own cloak…"
 
-At dusk, Dina hides in the reeds and watches her father show the Persian charter to the cloaked leader, with the ruins of Penuel above.
+At dusk, Dina peers out from the reeds as her father shows the Persian charter to the local herdsmen's leader, bargaining over a toll, with the ruins of Penuel above.
 
 ```
 Create a wide 16:9 image.
 
 This is the next image in the same series. Keep the same photographic style and the same characters' faces and clothing, but follow the new scene, viewpoint, and lighting described below. Do not copy the previous image's composition.
 
-Scene: The floor of the Yabbok valley at dusk the evening before, around 485 BCE, in the Persian period. A medium view from upstream, from inside a thicket of tall giant reeds and pink oleanders under a bending willow at the river's edge. A river otter pauses on a wet rock nearby.
+Scene: A peaceful river crossing on the floor of the Yabbok valley at dusk, around 485 BCE, in the Persian period, where a family of travelers has met a band of local herdsmen and is bargaining over a toll. A medium view from upstream, through tall giant reeds and pink oleanders under a bending willow at the river's edge. A river otter pauses on a wet rock nearby.
 
-Dina is the focus, close in the foreground: the same Judean girl of fifteen with long dark hair in a single braid, large dark watchful eyes, and a sharp, alert face, in her dusty ochre wool traveling dress and deep Phoenician-purple cloak. She crouches hidden among the reeds, parting them with one hand, holding her breath as she watches.
+Dina is the focus, close in the foreground: the same Judean girl of fifteen with long dark hair in a single braid, large dark watchful eyes, and a sharp, alert face, in her dusty ochre wool traveling dress and deep Phoenician-purple cloak. She kneels among the reeds, parting them with one hand, peering out with curiosity at the meeting on the path.
 
-Beyond her on the riverside path, a few paces away, stands her father, the same broad-shouldered Judean man of about fifty with a thick black beard streaked with gray, here in a brown wool traveling cloak over a striped tunic. He holds out a rolled parchment charter with a hanging royal seal toward the hill-men's leader. The leader, the same height and build as her father, wears a dark hooded goat-hair cape drawn across most of his face, so his features can't be seen, and shakes his head with one hand raised. Behind the leader, a group of about ten hill-men in rough goat-hair cloaks, some with walking staffs, stand across the path. Behind her father stand the family's hired escort and Dina's older brothers, tense and watchful: Shimon, the same lean young man of about twenty with a short black beard, and Levi, a young man of about eighteen with a wisp of a beard.
+A few paces beyond her on the riverside path, her father, the same broad-shouldered Judean man of about fifty with a thick black beard streaked with gray, here in a brown wool traveling cloak over a striped tunic, holds up a rolled parchment charter with a hanging royal seal and explains it with an open hand. Facing him, the herdsmen's leader, a man of the same height and build, with his dark goat-hair hood pulled low against the evening chill so his face is in shadow, shakes his head and gestures down the valley, haggling. Behind the leader, his kinsmen, about ten herdsmen in rough goat-hair cloaks, wait on the path with their goats and walking staffs. Behind her father, the men of the family's caravan look on, among them Dina's older brothers: Shimon, the same lean young man of about twenty with a short black beard, and Levi, a young man of about eighteen with a wisp of a beard.
 
 High on the ridge above, the broken stone walls and tower of the ancient fortress of Penuel stand against the evening sky.
 
 Style: A photorealistic cinematic film still, like a frame from a big-budget historical drama shot on location in a real Middle Eastern gorge, with the natural detail of landscape and wildlife photography. Natural light and real textures: weathered limestone and reddish sandstone cliffs, lichen-covered fallen stone blocks, foaming white water, soft mist drifting through the canyon, pink oleanders, giant reeds, and willows along the river. Realistic Near Eastern faces, skin, and handwoven clothing. Rich, natural color: limestone cream, sage and olive green, deep river blue, peach and rose sky, oleander pink, with Phoenician purple as an accent. No painterly or illustrated look. In this image: the last warm glow of dusk on the cliff tops and the ruins, a pale peach and lavender sky, the valley floor in cool blue shadow, and faint mist rising off the river.
 
-Historical details: Persian-period Gilead, an Achaemenid royal charter as a rolled parchment with a hanging seal, wool and goat-hair clothing, leather sandals, wooden walking staffs, giant reeds, oleanders, and willows by the river, oak and terebinth trees, ruined Iron Age stone fortifications, no anachronisms.
+Historical details: Persian-period Gilead, an Achaemenid royal charter as a rolled parchment with a hanging seal, wool and goat-hair clothing, leather sandals, wooden walking staffs, goats, giant reeds, oleanders, and willows by the river, oak and terebinth trees, ruined Iron Age stone fortifications, no anachronisms.
 
 Do not include any text, letters, or writing in the image.
 ```
