@@ -29,6 +29,7 @@
   --surface: #FFFFFF;
   --ink: #14231D;
   --muted: #4F6157;
+  --ink-soft: #2C3D35;
   --rule: #D3DDCC;
   --accent: #1B6B4A;
   --on-accent: #FFFFFF;
@@ -43,6 +44,7 @@
     --surface: #15251E;
     --ink: #EAF2EA;
     --muted: #9FB3A6;
+    --ink-soft: #CFDDD3;
     --rule: #274236;
     --accent: #7FD6A4;
     --on-accent: #0E1A15;
@@ -55,6 +57,7 @@
   --surface: #15251E;
   --ink: #EAF2EA;
   --muted: #9FB3A6;
+  --ink-soft: #CFDDD3;
   --rule: #274236;
   --accent: #7FD6A4;
   --on-accent: #0E1A15;
@@ -92,9 +95,9 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
   gap: 0.5rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--rule);
 }
-.brand { font: 500 1.35rem/1.2 var(--font-display); text-decoration: none; letter-spacing: -0.01em; }
-.nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin: 0; padding: 0; list-style: none; }
-.nav a { font-size: 0.95rem; color: var(--muted); text-decoration: none; padding-block: 0.25rem; }
+.brand { font: 500 1.35rem/1.2 var(--font-display); text-decoration: none; letter-spacing: -0.01em; display: inline-flex; align-items: center; min-height: 44px; }
+.nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; list-style: none; }
+.nav a { font-size: 0.95rem; color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
 .nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 6px; text-decoration-thickness: 2px; }
 
 /* Hero */
@@ -114,10 +117,10 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 .lede { font-size: 1.15rem; max-width: 38rem; margin: 0 0 1rem; }
-.opento { color: var(--muted); font-size: 0.98rem; max-width: 38rem; margin: 0 0 1.75rem; }
+.opento { color: var(--ink-soft); font-size: 0.98rem; max-width: 38rem; margin: 0 0 1.75rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .btn {
-  display: inline-block; font: 600 0.95rem/1 var(--font-body);
+  display: inline-flex; align-items: center; min-height: 44px; font: 600 0.95rem/1 var(--font-body);
   padding: 0.85rem 1.25rem; border-radius: 4px; text-decoration: none;
   border: 1.5px solid var(--accent);
 }
@@ -149,6 +152,16 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 @media (max-width: 700px) { #do .do { grid-template-columns: minmax(0, 1fr); } }
 .do h3 { font: 500 1.4rem/1.2 var(--font-display); margin: 0 0 0.5rem; letter-spacing: -0.01em; }
 .do p { margin: 0; max-width: 32rem; }
+#do .do { gap: 1.25rem 3.5rem; }
+.svc p { margin: 0; max-width: 32rem; }
+.svc strong { font-weight: 600; color: var(--ink); }
+.pull {
+  margin: 0 0 2.5rem; max-width: 44rem; padding: 0.25rem 0 0.25rem 1.5rem;
+  border-left: 4px solid var(--accent);
+}
+.pull blockquote { margin: 0; font: italic 400 clamp(1.45rem, 3.2vw, 2rem)/1.3 var(--font-display); text-wrap: balance; }
+.pull blockquote p { margin: 0; }
+.pull figcaption { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.95rem; }
 .tools { margin: 2.5rem 0 0; padding-top: 1.25rem; border-top: 1px dashed var(--rule); font: 400 0.85rem/1.8 var(--font-mono); color: var(--muted); }
 .tools b { font-weight: 500; color: var(--ink); letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.75rem; margin-right: 0.75rem; }
 
@@ -167,6 +180,14 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory;
   overscroll-behavior-x: contain; padding-bottom: 1rem; scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
 }
+.track::after { content: ""; flex: 0 0 clamp(1rem, 6vw, 4rem); }
+.track-wrap { position: relative; }
+.track-wrap::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 1rem; width: clamp(2rem, 8vw, 5rem);
+  background: linear-gradient(to right, transparent, var(--bg)); pointer-events: none;
+  transition: opacity 0.2s;
+}
+.track-wrap.at-end::after { opacity: 0; }
 .story {
   flex: 0 0 min(88%, 31rem); scroll-snap-align: start; min-width: 0;
   display: flex; flex-direction: column; gap: 1.25rem;
@@ -190,6 +211,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .qcard blockquote p { margin: 0; }
 .qcard blockquote p + p { margin-top: 0.75rem; }
 .qcard figcaption { margin-top: 0; font: 500 0.78rem/1.4 var(--font-mono); color: var(--muted); }
+.src { display: inline-flex; align-items: center; min-height: 44px; }
 .qcard .src { color: var(--accent); text-underline-offset: 4px; }
 .qcard .who { font: 600 0.95rem/1.35 var(--font-body); color: var(--ink); display: block; }
 .qcard .who span { font-weight: 400; color: var(--muted); display: block; }
@@ -202,7 +224,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .ccol .ccard:last-child { flex: 1; }
 .ccard { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
 .ccard p { margin: 0; }
-.ccard a { color: var(--accent); text-underline-offset: 3px; }
+.ccard a { color: var(--accent); text-underline-offset: 3px; padding-block: 12px; } /* taller tap area without moving the line */
 .ccard .label { margin: 0.25rem 0 0; color: var(--accent); }
 .ico { width: 3rem; height: 3rem; border-radius: 50%; background: var(--mark); color: var(--ink); display: grid; place-content: center; }
 
@@ -213,14 +235,20 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 /* Footer */
 .foot {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem;
-  padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.92rem;
+  padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.92rem; align-items: center;
 }
-.foot a { text-underline-offset: 4px; }
-.foot ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin: 0; padding: 0; list-style: none; }
+.foot a { text-underline-offset: 4px; display: inline-flex; align-items: center; min-height: 44px; }
+.foot ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; list-style: none; }
 
 @media (max-width: 760px) {
-  .hero { grid-template-columns: minmax(0, 1fr); }
-  .portrait { max-width: 16rem; order: -1; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-top: 1.75rem; }
+  .portrait { max-width: 9rem; order: -1; }
+  /* Phones: bring the main actions up under the first paragraph so they show on the first screen. */
+  .hero-text { display: flex; flex-direction: column; }
+  .hero-text > * { order: 3; }
+  .hero-text > h1 { order: 0; }
+  .hero-text > .lede:first-of-type { order: 1; }
+  .hero-text > .actions { order: 2; margin-bottom: 1.75rem; }
 }
 </style>
 </head>
@@ -242,10 +270,9 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 
   <main id="top">
     <section class="hero" aria-labelledby="h-hero">
-      <div>
-        <p class="label">Technical content leader · AI-native documentation · Clarity &amp; customer experience</p>
+      <div class="hero-text">
         <h1 id="h-hero">Complicated services made clear and <span class="hl">usable</span>.</h1>
-        <p class="lede">I’m Batami Gold. I’ve got two decades of experience writing and managing documentation, with the last six at Microsoft and seven in security.</p>
+        <p class="lede">I’m Batami Gold, a technical content leader for AI-native documentation, clarity, and customer experience. I’ve got two decades of experience writing and managing documentation, with the last six at Microsoft and seven in security.</p>
         <p class="lede">These days, I focus on the knowledge behind the docs, drafting the hard parts myself. I build processes around that knowledge: who reviews, who’s informed, and how we know it reaches people.</p>
         <p class="lede">I want what’s true, current, and trusted to be the source that both readers and AI tools draw on.</p>
         <p class="opento">I’m open to both full-time roles and project work, in documentation leadership and technical content, communications, or project management, in Israel or remote in EMEA.</p>
@@ -260,43 +287,31 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 
     <section class="sec" id="do" aria-labelledby="h-do">
       <div class="sec-head">
-        <p class="label">What I do</p>
-        <h2 id="h-do">Bring me in for</h2>
+        <h2 id="h-do">What I do, and what to bring me in for</h2>
       </div>
-      <ul class="do">
-        <li>
-          <h3>Writing what’s hard to write</h3>
-          <p>Incident-response guidance, migration journeys, onboarding guides, and references. I work docs-as-code, in Markdown and Git, or in any tools you prefer. My work spans both quick fixes and extensive, cross-service content overhauls.</p>
-        </li>
-        <li>
-          <h3>Governing the knowledge layer</h3>
-          <p>Even when agents do the drafting, someone has to own what’s true. I set up review so that agents propose, humans approve, and the source stays canonical.</p>
-        </li>
-        <li>
-          <h3>AI-assisted content work</h3>
-          <p>I set direction for documentation agents, for tests of how well docs serve AI answers, and for ticket-driven doc fixes. I champion AI-native practice and use AI daily to draft, review, measure, and report on content.</p>
-        </li>
-        <li>
-          <h3>Keeping people aligned through change</h3>
-          <p>Migrations, acquisitions, deprecations, and incidents all need one clear account of what’s happening, what it means, and what to do next. I write it, get it through legal and product review, and keep stakeholders informed along the way.</p>
-        </li>
-        <li>
-          <h3>Running content projects end to end</h3>
-          <p>Planning and tracking content work so it lands with the release. I’ve run documentation backlogs in Azure DevOps and Jira, set priorities with product and engineering, and managed subcontractors through full content migrations and complicated projects.</p>
-        </li>
-        <li>
-          <h3>Leading content teams</h3>
-          <p>I coach and grow writers. My last role was leading a team of writers across Microsoft Defender services. Throughout my career, I’ve mentored junior writers and other people entering or pivoting into tech.</p>
-        </li>
+      <figure class="pull">
+        <blockquote><p>Agents propose, humans approve, and the source stays canonical.</p></blockquote>
+        <figcaption>How I govern documentation, even when agents do the drafting.</figcaption>
+      </figure>
+      <ul class="do svc">
+        <li><p><strong>Writing what’s hard to write.</strong> Incident-response guidance, migration journeys, onboarding guides, and references, from quick fixes to cross-service overhauls.</p></li>
+        <li><p><strong>Docs-as-code, or your tools.</strong> I work in Markdown and Git, or in whatever tools your team prefers.</p></li>
+        <li><p><strong>Governing the knowledge layer.</strong> Someone has to own what’s true. I set up the review process that keeps it that way.</p></li>
+        <li><p><strong>Directing AI content work.</strong> Documentation agents, tests of how well docs serve AI answers, and ticket-driven doc fixes.</p></li>
+        <li><p><strong>Using AI daily.</strong> I champion AI-native practice and use AI to draft, review, measure, and report on content.</p></li>
+        <li><p><strong>Keeping people aligned through change.</strong> One clear account of a migration, acquisition, deprecation, or incident: what’s happening, what it means, and what to do next.</p></li>
+        <li><p><strong>Getting it through review.</strong> I take that account through legal and product review and keep stakeholders informed along the way.</p></li>
+        <li><p><strong>Running content projects end to end.</strong> Backlogs in Azure DevOps and Jira, priorities set with product and engineering, and work that lands with the release.</p></li>
+        <li><p><strong>Managing subcontractors.</strong> Through full content migrations and complicated projects.</p></li>
+        <li><p><strong>Leading content teams.</strong> Most recently, a team of writers across Microsoft Defender services. I’ve mentored junior writers and people entering or pivoting into tech throughout my career.</p></li>
       </ul>
       <p class="tools"><b>Toolbox</b>Claude and Claude Code · ChatGPT · Microsoft Office suite, including Copilot · Markdown · Git, GitHub, and GitHub Copilot · Docs-as-code</p>
     </section>
 
     <section class="sec" id="together" aria-labelledby="h-together">
       <div class="sec-head">
-        <p class="label">Working together</p>
-        <h2 id="h-together">Where an AI pipeline needs a human editor</h2>
-        <p>AI can do correctness. Taste, judgment, and ownership of what is true still need a person. These are the shapes that work usually takes.</p>
+        <h2 id="h-together">Working together where an AI pipeline needs a human editor</h2>
+        <p>AI can do correctness. Taste, judgment, and ownership of what is true still need a person. These are the shapes our work together usually takes.</p>
       </div>
       <ul class="do">
         <li>
@@ -318,8 +333,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
     <section class="sec" id="work" aria-labelledby="h-work">
       <div class="sec-head carousel-head">
         <div>
-          <p class="label">Selected work</p>
-          <h2 id="h-work">Projects I’ve owned</h2>
+          <h2 id="h-work">Selected projects I’ve owned</h2>
         </div>
         <div class="carousel-nav">
           <span class="ccount" id="work-count" aria-live="polite"></span>
@@ -328,6 +342,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
         </div>
       </div>
 
+      <div class="track-wrap" id="work-wrap">
       <div class="track" id="work-track" tabindex="0" role="region" aria-label="Project stories, scroll sideways for more">
       <article class="story">
         <div>
@@ -394,12 +409,12 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
         </dl>
       </article>
       </div>
+      </div>
     </section>
 
     <section class="sec" id="words" aria-labelledby="h-words">
       <div class="sec-head">
-        <p class="label">Kind words</p>
-        <h2 id="h-words">What colleagues say</h2>
+        <h2 id="h-words">Kind words: what colleagues say</h2>
       </div>
       <figure class="quote">
         <blockquote>
@@ -419,8 +434,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 
     <section class="sec" id="community" aria-labelledby="h-comm">
       <div class="sec-head">
-        <p class="label">Speaking and community</p>
-        <h2 id="h-comm">Speaking, communications, and leadership forums</h2>
+        <h2 id="h-comm">Speaking, community, communications, and leadership forums</h2>
       </div>
       <div class="comm">
         <div class="ccol">
@@ -469,8 +483,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 
     <section class="sec" id="about" aria-labelledby="h-about">
       <div class="sec-head">
-        <p class="label">About</p>
-        <h2 id="h-about">The thread through my work</h2>
+        <h2 id="h-about">About me: the thread through my work</h2>
       </div>
       <div class="about">
         <p>I believe information should be accessible, findable, and usable, and that people should hear it clearly when it matters to them. I’ve spent my career making that true for products and teams going through change.</p>
@@ -494,6 +507,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   const prev = document.getElementById('work-prev');
   const next = document.getElementById('work-next');
   const count = document.getElementById('work-count');
+  const wrap = document.getElementById('work-wrap');
   const cards = [...track.children];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const stepWidth = () => cards[1].offsetLeft - cards[0].offsetLeft;
@@ -503,6 +517,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
     const i = atEnd ? cards.length - 1 : Math.min(cards.length - 1, Math.round(track.scrollLeft / stepWidth()));
     prev.disabled = track.scrollLeft <= 1;
     next.disabled = atEnd;
+    wrap.classList.toggle('at-end', atEnd);
     count.textContent = `${i + 1} / ${cards.length}`;
   };
   const go = dir => track.scrollBy({ left: dir * stepWidth(), behavior: reduce.matches ? 'auto' : 'smooth' });
